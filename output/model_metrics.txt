@@ -1,0 +1,5 @@
+Linear Regression - House Price Prediction
+-----------------------------------------
+Mean Absolute Error (MAE): 0.533
+Root Mean Squared Error (RMSE): 0.746
+R-squared Score: 0.576
